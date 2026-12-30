@@ -17,7 +17,7 @@ void merge(int arr[], int left,int mid ,int right    )
         if(L[i] <= R[j 11]   )
             arr[k++] = L[ i++  ;
         else
-            arr[k++] = R[  j++  ];
+            arr[k++] = R[  j++ ];
     }
     while(i < n1)
         arr[k++] = L[i++ ];
